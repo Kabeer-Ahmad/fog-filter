@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="Fog Filter">
+  <g fill="#7FE3F2" stroke="#7FE3F2" stroke-width="18" stroke-linejoin="round">
+    <path d="M335.2 530 L389.9 530 L262 838 L150 838 Z"/>
+    <path d="M634.1 530 L688.8 530 L874 838 L762 838 Z"/>
+  </g>
+  <g fill="#F3F5F5" stroke="#F3F5F5" stroke-width="18" stroke-linejoin="round">
+    <path d="M491.5 530 L532.5 530 L538.1 610 L485.9 610 Z"/>
+    <path d="M480.3 690 L543.7 690 L554 838 L470 838 Z"/>
+  </g>
+  <g fill="#F3F5F5">
+    <rect x="372" y="196" width="380" height="58" rx="29" opacity="0.5"/>
+    <rect x="236" y="296" width="440" height="58" rx="29" opacity="0.74"/>
+    <rect x="330" y="396" width="470" height="58" rx="29" opacity="1"/>
+  </g>
+</svg>

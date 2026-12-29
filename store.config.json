@@ -1,0 +1,37 @@
+{
+  "configVersion": 0,
+  "apple": {
+    "version": "1.0.0",
+    "categories": ["UTILITIES", "NAVIGATION"],
+    "advisory": {
+      "alcoholTobaccoOrDrugUseOrReferences": "NONE",
+      "contests": "NONE",
+      "gamblingSimulated": "NONE",
+      "horrorOrFearThemes": "NONE",
+      "matureOrSuggestiveThemes": "NONE",
+      "medicalOrTreatmentInformation": "NONE",
+      "profanityOrCrudeHumor": "NONE",
+      "sexualContentGraphicAndNudity": "NONE",
+      "sexualContentOrNudity": "NONE",
+      "violenceCartoonOrFantasy": "NONE",
+      "violenceRealistic": "NONE",
+      "violenceRealisticProlongedGraphicOrSadistic": "NONE",
+      "gambling": false,
+      "unrestrictedWebAccess": false,
+      "kidsAgeBand": null,
+      "ageRatingOverride": "NONE",
+      "koreaAgeRatingOverride": "NONE"
+    },
+    "release": { "automaticRelease": false },
+    "info": {
+      "en-US": {
+        "title": "Fog Filter",
+        "subtitle": "A clearer road view in fog",
+        "promoText": "Mount your phone on the dash and see the camera view with less fog, live. Everything is processed on your phone.",
+        "description": "Fog Filter turns your iPhone into a live road view with less fog.\n\nPut the phone in a dashboard mount with the back camera facing the road. Fog Filter reduces the haze in the camera picture as you go, and marks lane lines and obstacles when it can make them out.\n\nWHAT IT DOES\n• Reduces fog in the live camera picture\n• Marks lane lines when they are visible\n• Outlines vehicles, bikes, people and animals it recognizes\n• Shows how thick the fog looks: light, moderate or dense\n• Lets you choose High, Medium or Off with one tap\n\nMADE TO BE GLANCED AT\nLarge controls, short messages and a landscape layout. If the picture ever stops updating, a full red screen tells you to look at the road.\n\nPRIVATE BY DESIGN\nVideo is processed on your phone and is never saved or uploaded. No account, no ads, no tracking. It works without an internet connection.\n\nTRY IT FIRST\nThe built-in demo shows the filter and lane lines on a simulated foggy road.\n\nPLEASE READ\nFog Filter is a driving aid, not a safety system. It can only strengthen what the camera picks up. It cannot show something the fog hides completely, it can miss vehicles, people, animals and lane lines, and it can mark things that are not there. Always look at the road through the windshield, slow down in fog, set the app up before you move, and follow local law on using a phone in a car.",
+        "keywords": ["fog", "haze", "mist", "defog", "dashcam", "camera", "driving", "road", "lane", "visibility", "weather", "winter", "smog"],
+        "releaseNotes": "First release."
+      }
+    }
+  }
+}
