@@ -40,7 +40,13 @@ Early version, not yet in the app stores.
 - Lane lines are drawn straight, so on a bend they are only right close to the car.
 - Straight edges that are not lane paint can be marked as lines.
 
-## Run it
+## Try it on Android
+
+Download the APK from the [v1.0.0 test release](https://github.com/Kabeer-Ahmad/fog-filter/releases/tag/v1.0.0)
+and open it on a 64-bit phone with Android 8 or newer. Android will ask you to allow installs
+from your browser or file app. It is an early test build, so try the demo first.
+
+## Run it from source
 
 You need [Node.js](https://nodejs.org) and either Xcode (iOS) or Android Studio (Android).
 Expo Go will not work, because it does not include the camera and GPU libraries.
